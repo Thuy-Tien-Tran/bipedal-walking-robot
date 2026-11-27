@@ -1,0 +1,19 @@
+<mujoco model="joint_samples">
+  <compiler angle="radian" />
+  <option gravity="0 0 -9.81" timestep="0.002" />
+  
+  <worldbody>
+    <!-- Ground land and lighting-->
+      <light pos="0 .2 5" />
+      <geom type="plane" size="3 2 0.1" rgba="0.85 0.85 0.85 1" />
+    
+    <!--1. NO JOINT: fixed to the world-->
+    <body name="fixed" pos=".2 0 1.2">
+        <geom type="box" size="0.14 0.14 0.14" mass="1" rgba="0.9 0.25 0.25 1" />
+    </body>
+
+    <!-- Visual guide for the slide joint -->
+    <geom type=""
+
+  </worldbody>
+</mujoco>

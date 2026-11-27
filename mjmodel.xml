@@ -1,0 +1,10 @@
+<mujoco model="my_test">
+  <worldbody>
+    <geom name="floor" type="plane" size="5 5 0.1" rgba="1 1 1 0.5" />
+    <geom name="red_box" type="box" size=".2 .2 .2" rgba="1 0 0 1" />
+    <body pos=".2 .2 .5">
+      <freejoint />
+      <geom name="green_sphere"  size=".1" rgba="0 1 0 1" condim="6" friction="1 0.01 0.005" />
+    </body>
+  </worldbody>
+</mujoco>
