@@ -1,5 +1,5 @@
 import mujoco
 import mujoco.viewer
 
-model = mujoco.MjModel.from_xml_path("./joints.xml")
+model = mujoco.MjModel.from_xml_path("./demo.xml")
 mujoco.viewer.launch(model)

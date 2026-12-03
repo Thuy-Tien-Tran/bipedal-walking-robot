@@ -1,2 +1,10 @@
 ERROR Mon Nov 23 20:51:53 2026: gladLoadGL error
 
+WARNING Thu Nov 26 20:55:10 2026: Nan, Inf or huge value in QACC at DOF 1. The simulation is unstable. Time = 34.4300.
+
+WARNING Thu Nov 26 21:05:31 2026: Nan, Inf or huge value in QACC at DOF 2. The simulation is unstable. Time = 62.3140.
+
+WARNING Thu Nov 26 21:08:35 2026: Nan, Inf or huge value in QACC at DOF 2. The simulation is unstable. Time = 12.3100.
+
+WARNING Mon Nov 30 21:26:00 2026: Nan, Inf or huge value in QACC at DOF 8. The simulation is unstable. Time = 48.0600.
+
